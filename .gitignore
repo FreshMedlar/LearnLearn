@@ -46,3 +46,6 @@ data/graph/positions.json
 /Dictionaries/
 /blob_storage/
 /logs/
+
+# Ignoro-local backup snapshots
+/data.backup-*/
